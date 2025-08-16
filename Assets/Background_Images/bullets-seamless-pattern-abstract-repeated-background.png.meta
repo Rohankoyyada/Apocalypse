@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 88f82c33cec11174e8a370d63c63815f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4237645767195885687
+    second: bullets-seamless-pattern-abstract-repeated-background_0
+  - first:
+      213: 279261690247521441
+    second: bullets-seamless-pattern-abstract-repeated-background_1
+  - first:
+      213: -7205360376281639618
+    second: bullets-seamless-pattern-abstract-repeated-background_2
+  - first:
+      213: 4668784914480938794
+    second: bullets-seamless-pattern-abstract-repeated-background_3
+  - first:
+      213: -1977304230972844171
+    second: bullets-seamless-pattern-abstract-repeated-background_4
+  - first:
+      213: -8915796825963867197
+    second: bullets-seamless-pattern-abstract-repeated-background_5
+  - first:
+      213: 1270638253025171938
+    second: bullets-seamless-pattern-abstract-repeated-background_6
+  - first:
+      213: -6416588347543164298
+    second: bullets-seamless-pattern-abstract-repeated-background_7
+  - first:
+      213: -7013002123193667240
+    second: bullets-seamless-pattern-abstract-repeated-background_8
+  - first:
+      213: -2146316790828910785
+    second: bullets-seamless-pattern-abstract-repeated-background_9
+  - first:
+      213: 4122267429626393299
+    second: bullets-seamless-pattern-abstract-repeated-background_10
+  - first:
+      213: -7484588452106901681
+    second: bullets-seamless-pattern-abstract-repeated-background_11
+  - first:
+      213: -4241635368572586708
+    second: bullets-seamless-pattern-abstract-repeated-background_12
+  - first:
+      213: 3213352913106050260
+    second: bullets-seamless-pattern-abstract-repeated-background_13
+  - first:
+      213: 7830214063630831029
+    second: bullets-seamless-pattern-abstract-repeated-background_14
+  - first:
+      213: 8201751851418899348
+    second: bullets-seamless-pattern-abstract-repeated-background_15
+  - first:
+      213: -4194494515088788590
+    second: bullets-seamless-pattern-abstract-repeated-background_16
+  - first:
+      213: -1135264235325025870
+    second: bullets-seamless-pattern-abstract-repeated-background_17
+  - first:
+      213: -710913068479781464
+    second: bullets-seamless-pattern-abstract-repeated-background_18
+  - first:
+      213: -8932856586210906424
+    second: bullets-seamless-pattern-abstract-repeated-background_19
+  - first:
+      213: 8237961899130891798
+    second: bullets-seamless-pattern-abstract-repeated-background_20
+  - first:
+      213: -1704791732301828465
+    second: bullets-seamless-pattern-abstract-repeated-background_21
+  - first:
+      213: 4634375921830205370
+    second: bullets-seamless-pattern-abstract-repeated-background_22
+  - first:
+      213: -7217917671436804072
+    second: bullets-seamless-pattern-abstract-repeated-background_23
+  - first:
+      213: 8177868251424055873
+    second: bullets-seamless-pattern-abstract-repeated-background_24
+  - first:
+      213: -6178450327725917565
+    second: bullets-seamless-pattern-abstract-repeated-background_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1748
+        width: 321
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ff95270abd035c0800000000000000
+      internalID: -4237645767195885687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_1
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1787
+        width: 154
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a42496170320e300800000000000000
+      internalID: 279261690247521441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1748
+        width: 320
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35de05d9ea610c90800000000000000
+      internalID: -7205360376281639618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_3
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1787
+        width: 154
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fb658b42bdac040800000000000000
+      internalID: 4668784914480938794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 102
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5779cf337443f84e0800000000000000
+      internalID: -1977304230972844171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_5
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1387
+        width: 147
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c35ed2560ab44480800000000000000
+      internalID: -8915796825963867197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_6
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1272
+        width: 340
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9969d42c632a110800000000000000
+      internalID: 1270638253025171938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_7
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1387
+        width: 148
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a67caf4e2b3f6a0800000000000000
+      internalID: -6416588347543164298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_8
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1272
+        width: 237
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8513bf5b9bfccae90800000000000000
+      internalID: -7013002123193667240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1127
+        width: 183
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37bf2b1040c632e0800000000000000
+      internalID: -2146316790828910785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_10
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1035
+        width: 70
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d23b04f26c353930800000000000000
+      internalID: 4122267429626393299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_11
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1127
+        width: 183
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f476d263576612890800000000000000
+      internalID: -7484588452106901681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_12
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 1035
+        width: 70
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c257f7dfa1fa225c0800000000000000
+      internalID: -4241635368572586708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_13
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 748
+        width: 320
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc17ab037f189c20800000000000000
+      internalID: 3213352913106050260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_14
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 787
+        width: 154
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdcbf164328aac60800000000000000
+      internalID: 7830214063630831029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_15
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 749
+        width: 321
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493d9b7aad972d170800000000000000
+      internalID: 8201751851418899348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_16
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 787
+        width: 154
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293fecf36792ac5c0800000000000000
+      internalID: -4194494515088788590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 103
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b11f3f513bbe30f0800000000000000
+      internalID: -1135264235325025870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_18
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 387
+        width: 148
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5641fa4545226f0800000000000000
+      internalID: -710913068479781464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_19
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 272
+        width: 339
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cee36d534e180480800000000000000
+      internalID: -8932856586210906424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_20
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 387
+        width: 148
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e26ee53be135270800000000000000
+      internalID: 8237961899130891798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_21
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 272
+        width: 237
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e602ca3fc5758e0800000000000000
+      internalID: -1704791732301828465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_22
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 127
+        width: 183
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab71050d85c905040800000000000000
+      internalID: 4634375921830205370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_23
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 35
+        width: 70
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810aef7be1ec4db90800000000000000
+      internalID: -7217917671436804072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_24
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 127
+        width: 183
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1426312b8df9d7170800000000000000
+      internalID: 8177868251424055873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bullets-seamless-pattern-abstract-repeated-background_25
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 35
+        width: 70
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a3089692cb14aa0800000000000000
+      internalID: -6178450327725917565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bullets-seamless-pattern-abstract-repeated-background_0: -4237645767195885687
+      bullets-seamless-pattern-abstract-repeated-background_1: 279261690247521441
+      bullets-seamless-pattern-abstract-repeated-background_10: 4122267429626393299
+      bullets-seamless-pattern-abstract-repeated-background_11: -7484588452106901681
+      bullets-seamless-pattern-abstract-repeated-background_12: -4241635368572586708
+      bullets-seamless-pattern-abstract-repeated-background_13: 3213352913106050260
+      bullets-seamless-pattern-abstract-repeated-background_14: 7830214063630831029
+      bullets-seamless-pattern-abstract-repeated-background_15: 8201751851418899348
+      bullets-seamless-pattern-abstract-repeated-background_16: -4194494515088788590
+      bullets-seamless-pattern-abstract-repeated-background_17: -1135264235325025870
+      bullets-seamless-pattern-abstract-repeated-background_18: -710913068479781464
+      bullets-seamless-pattern-abstract-repeated-background_19: -8932856586210906424
+      bullets-seamless-pattern-abstract-repeated-background_2: -7205360376281639618
+      bullets-seamless-pattern-abstract-repeated-background_20: 8237961899130891798
+      bullets-seamless-pattern-abstract-repeated-background_21: -1704791732301828465
+      bullets-seamless-pattern-abstract-repeated-background_22: 4634375921830205370
+      bullets-seamless-pattern-abstract-repeated-background_23: -7217917671436804072
+      bullets-seamless-pattern-abstract-repeated-background_24: 8177868251424055873
+      bullets-seamless-pattern-abstract-repeated-background_25: -6178450327725917565
+      bullets-seamless-pattern-abstract-repeated-background_3: 4668784914480938794
+      bullets-seamless-pattern-abstract-repeated-background_4: -1977304230972844171
+      bullets-seamless-pattern-abstract-repeated-background_5: -8915796825963867197
+      bullets-seamless-pattern-abstract-repeated-background_6: 1270638253025171938
+      bullets-seamless-pattern-abstract-repeated-background_7: -6416588347543164298
+      bullets-seamless-pattern-abstract-repeated-background_8: -7013002123193667240
+      bullets-seamless-pattern-abstract-repeated-background_9: -2146316790828910785
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
